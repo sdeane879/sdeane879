@@ -15,6 +15,8 @@ Backend fundamentals — APIs, data pipelines, deployment, and the parts of soft
  
 I'm looking to get involved in research projects, particularly anything touching backend systems, data, or applied ML.
 
+https://www.linkedin.com/in/sibiladeane
+
 Fun fact: I wingfoil
 
 <!--
