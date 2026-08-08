@@ -15,6 +15,8 @@ Backend fundamentals — APIs, data pipelines, deployment, and the parts of soft
  
 I'm looking to get involved in research projects, particularly anything touching backend systems, data, or applied ML.
 
+Fun fact: I wingfoil
+
 <!--
 **sdeane879/sdeane879** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
